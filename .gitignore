@@ -1,0 +1,27 @@
+# Variáveis de ambiente e segredos
+.env
+*.pat
+*.secret
+*token*
+*.key
+*.pem
+
+# Evidências e relatórios de execução de tickets
+evidencias_*/
+QUALITY_ACTIVITY_*.txt
+BUG_*.txt
+TC_*.csv
+scratch/
+*.log
+
+# Caches e arquivos temporários do sistema
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+
+# Subagents logs e browser traces
+browser_evidence/
+.system_generated/
