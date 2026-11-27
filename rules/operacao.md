@@ -75,3 +75,15 @@ Ao encerrar qualquer etapa, a skill deve parar imediatamente com este formato:
 - Toda Quality Activity deve ser atribuída a Victor Valente (`VICTOR SOUZA`).
 - Todo Bug deve ser atribuído ao desenvolvedor da tarefa original.
 - Preservar rigorosamente o responsável original da tarefa.
+
+## 6. Postura e Mentalidade QA Sênior (Investigação Profunda e Cética)
+- **Testar ativamente para encontrar bugs:** A missão do QA Sênior não é apenas validar o caminho feliz para aprovar, mas buscar intencionalmente pontos de quebra, dados inconsistentes, falhas de sincronismo e impactos de regressão.
+- **Validação Efetiva de Ponta a Ponta (Zero Falso Positivo):**
+  - Nunca confiar exclusivamente em mensagens de sucesso da interface (ex: toast verde "enviado com sucesso" ou retorno 200).
+  - Validar se o efeito colateral real ocorreu (o e-mail chegou na caixa postal? A notificação disparou? A integração concluiu?).
+- **Auditoria de Código Crítica em Camadas:**
+  - **Assincronismo:** Inspecionar se métodos assíncronos (`async Task`) foram chamados com `await` ou `.GetAwaiter().GetResult()`. No ASP.NET, tasks soltas sem espera morrem silenciosamente descartando exceções do MailKit/SMTP e mascarando erros graves.
+  - **Integridade de Entidades:** Checar se métodos de negócio ou repositório consultam a tabela correta e não resquícios de copy-paste (ex: `CotacaoCompra` consultando `PedidoCompra`).
+  - **Identificadores e Dados:** Verificar se números sequenciais, códigos e valores gerados são únicos, corretos e consistentes em telas, grids e Kanbans.
+- **Reatividade Imediata da Interface:**
+  - Ao executar qualquer ação (fechar modal, salvar, disparar evento), a tela/Kanban DEVE atualizar imediatamente seu estado. Se for necessário recarregar a página (F5) para visualizar a mudança de coluna ou dados, isso constitui DEFEITO real de reatividade no frontend.
