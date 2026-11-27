@@ -87,4 +87,4 @@ O comando `/Analise` executa a esteira oficial de qualidade de ponta a ponta de 
 4. Finalize no formato padrão e **aguarde o comando de decisão de Victor**:
    - Se a tarefa estiver em **QA** e aprovada: aguardar comando **`/Aprovado`** (moverá para Pre-Prod e notificará Teams).
    - Se a tarefa estiver em **Pre-Prod** e aprovada: aguardar comando **`/Finalizado`** (moverá para Finalizado e notificará Teams).
-   - Se houver reprovação em qualquer ambiente: aguardar comando **`/Erro`** (moverá para Correção).
+   - Se houver reprovação em qualquer ambiente: aguardar comando **`/Erro`** (moverá para Correção com status/tag `Waiting-Correction`).

@@ -1,11 +1,3 @@
----
-name: erro
-description: >-
-  Executa a etapa /Erro da Skill Victor no ERP IzzyWay sob modo supervisionado. Apresenta os defeitos confirmados,
-  prepara individualmente os Bugs, aguarda aprovação de Victor para cada um, publica diagnóstico e move o card
-  para Correção mediante autorização explícita. Uso: /erro <ID>
----
-
 # /Erro [ID] — Fluxo Supervisionado
 
 Este comando executa a etapa de reporte de defeitos com estrita supervisão e confirmação visual.
@@ -15,9 +7,9 @@ Este comando executa a etapa de reporte de defeitos com estrita supervisão e co
 3. **Autorização Prévia:** Apresente o conteúdo do Bug e **aguarde aprovação de Victor antes de criar cada Bug**.
 4. **Criação no Azure DevOps:** Após aprovação, crie o Bug via Azure DevOps REST API, atribuído ao **desenvolvedor responsável pela tarefa original** e vinculado à tarefa original.
 5. **Sugestão de Correção:** Apresente a sugestão técnica de correção (arquivo, trecho afetado, correção proposta e justificativa).
-6. **Comentário de Reprovação:** Prepare o comentário oficial de reprovação e **aguarde aprovação antes de publicar**.
-7. **Movimentação do Card (QA ou Pre-Prod -> Correção):** Solicite autorização de Victor antes de mover a tarefa para a coluna **Correção** via Azure DevOps REST API, **preservando o responsável original**.
-8. **Confirmação:** Confirme que o Bug foi criado, o comentário postado e a tarefa movimentada para **Correção**.
+6. **Comentário de Reprovação com Evidências Integradas e Sinalizadas:** O comentário oficial de reprovação deve conter obrigatoriamente as evidências (prints/imagens anexadas) inseridas no próprio corpo do comentário, com os pontos de erro sinalizados/circulados na imagem de forma intuitiva, estruturado item a item: `1 - Defeito, descrição técnica e Evidência`, `2 - Defeito, descrição técnica e Evidência`... **Aguarde aprovação antes de publicar**.
+7. **Movimentação do Card:** Solicite autorização de Victor antes de mover a tarefa para a coluna **Correção** (State: `Correction`), atualizando obrigatoriamente a Tag/Status para **`Waiting-Correction`**.
+8. **Confirmação:** Confirme que o Bug foi criado, o comentário postado, o status/tag atualizado para `Waiting-Correction` e a tarefa movimentada para Correção, **preservando o responsável original**.
 
 Encerre no formato padrão:
 **Etapa atual:** [Nome da etapa]  

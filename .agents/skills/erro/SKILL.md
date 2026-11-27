@@ -15,9 +15,12 @@ Este comando executa a etapa de reporte de defeitos com estrita supervisão e co
 3. **Autorização Prévia:** Apresente o conteúdo do Bug e **aguarde aprovação de Victor antes de criar cada Bug**.
 4. **Criação no Azure DevOps:** Após aprovação, crie o Bug via Azure DevOps REST API, atribuído ao **desenvolvedor responsável pela tarefa original** e vinculado à tarefa original.
 5. **Sugestão de Correção:** Apresente a sugestão técnica de correção (arquivo, trecho afetado, correção proposta e justificativa).
-6. **Comentário de Reprovação:** Prepare o comentário oficial de reprovação e **aguarde aprovação antes de publicar**.
-7. **Movimentação do Card (QA ou Pre-Prod -> Correção):** Solicite autorização de Victor antes de mover a tarefa para a coluna **Correção** via Azure DevOps REST API, **preservando o responsável original**.
-8. **Confirmação:** Confirme que o Bug foi criado, o comentário postado e a tarefa movimentada para **Correção**.
+6. **Comentário de Reprovação com Evidências Integradas e Sinalizadas:** O comentário oficial de reprovação no card principal deve conter obrigatoriamente as evidências (prints/imagens anexadas) inseridas diretamente no próprio corpo do comentário, com os pontos de falha devidamente circulados ou destacados na imagem de forma intuitiva, estruturado item a item no formato:
+   - `1 - Defeito [Título/Bug], descrição técnica e Evidência [print com erro sinalizado/circulado]`
+   - `2 - Defeito [Título/Bug], descrição técnica e Evidência [print com erro sinalizado/circulado]`
+   Aguarde aprovação de Victor antes de publicar.
+7. **Movimentação do Card (QA ou Pre-Prod -> Correção):** Solicite autorização de Victor antes de mover a tarefa para a coluna **Correção** (State: `Correction`) via Azure DevOps REST API, **atualizando obrigatoriamente a Tag/Status para `Waiting-Correction`** e **preservando o responsável original**.
+8. **Confirmação:** Confirme que os Bugs foram criados, o comentário postado, o status/tag atualizado para `Waiting-Correction` e a tarefa movimentada para **Correção**.
 
 Encerre no formato padrão:
 **Etapa atual:** [Nome da etapa]  
