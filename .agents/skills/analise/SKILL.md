@@ -41,11 +41,12 @@ O comando `/Analise` executa a esteira oficial de qualidade de ponta a ponta de 
 
 ### Etapa 04 — Publicação da Quality Activity
 1. Após autorização expressa, utilize a REST API do Azure DevOps para criar ou atualizar a Quality Activity.
-2. Atribua obrigatoriamente a Quality Activity a **Victor Valente** (`VICTOR SOUZA`), com State `In Progress`.
-3. Vincule a Quality Activity como item filho (*Child*) da tarefa original.
-4. Salve também o arquivo físico na raiz `QUALITY_ACTIVITY_<ID>.txt` e a planilha de casos de teste `TC_<Modulo>_<ID>_<Data>.csv`.
-5. Apresente o ID, link e responsável.
-6. Finalize no formato padrão e **aguarde aprovação de Victor** para a próxima etapa.
+2. Defina o título obrigatoriamente no formato: `[ID da tarefa principal] - [Título da tarefa principal]`.
+3. Atribua obrigatoriamente a Quality Activity a **Victor Valente** (`VICTOR SOUZA`), com State `In Progress`.
+4. Vincule a Quality Activity como item filho (*Child*) da tarefa original.
+5. Salve também o arquivo físico na raiz `QUALITY_ACTIVITY_<ID>.txt` e a planilha de casos de teste `TC_<Modulo>_<ID>_<Data>.csv`.
+6. Apresente o ID, link e responsável.
+7. Finalize no formato padrão e **aguarde aprovação de Victor** para a próxima etapa.
 
 ---
 
