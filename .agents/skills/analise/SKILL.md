@@ -71,20 +71,20 @@ O comando `/Analise` executa a esteira oficial de qualidade de ponta a ponta de 
 ---
 
 ### Etapa 07 — Atualização da documentação
-1. Atualize a Quality Activity no Azure DevOps via REST API e o arquivo físico local com os resultados e evidências autorizados.
-2. Realize o upload das imagens de evidência para a Quality Activity e para o card da tarefa principal via REST API.
-3. Publique o comentário unificado oficial de relatório de testes em ambos os cards.
+1. Crie ou atualize a Quality Activity no Azure DevOps via REST API e os arquivos físicos locais (`QUALITY_ACTIVITY_<ID>.txt` e planilha CSV).
+2. Realize o upload das imagens de evidência para a Quality Activity se aplicável.
+3. **NÃO publique comentário no card da tarefa principal:** A postagem de comentários oficiais com defeitos e evidências anotadas é realizada **EXCLUSIVAMENTE durante a etapa `/Erro`** (ou `/Aprovado`/`/Finalizado`).
 4. Preserve rigorosamente o responsável original da tarefa principal.
-5. Apresente a documentação atualizada no chat.
-6. Finalize no formato padrão e **aguarde aprovação de Victor** para a apresentação do relatório final.
+5. Apresente a documentação e os erros detalhados no chat.
+6. Prossiga para a Etapa 08.
 
 ---
 
 ### Etapa 08 — Relatório final
-1. Apresente o resumo consolidado: cenários aprovados, reprovados, bloqueados e não executados.
-2. Apresente os defeitos confirmados com diagnóstico preliminar e as observações técnicas.
-3. **REGRA DE OURO:** O comando `/Analise` **NUNCA move o card da tarefa principal** de coluna. A tarefa permanece na coluna em que está até a decisão por comando posterior.
+1. Apresente o resumo consolidado no chat: cenários aprovados, reprovados, bloqueados e defeitos confirmados.
+2. A etapa `/Analise` encerra aqui: com o teste executado, os erros reportados no chat e a Quality Activity criada/atualizada no Azure DevOps.
+3. **REGRA DE OURO:** O comando `/Analise` **NUNCA move o card da tarefa principal** de coluna nem posta comentário no card principal.
 4. Finalize no formato padrão e **aguarde o comando de decisão de Victor**:
    - Se a tarefa estiver em **QA** e aprovada: aguardar comando **`/Aprovado`** (moverá para Pre-Prod e notificará Teams).
    - Se a tarefa estiver em **Pre-Prod** e aprovada: aguardar comando **`/Finalizado`** (moverá para Finalizado e notificará Teams).
-   - Se houver reprovação em qualquer ambiente: aguardar comando **`/Erro`** (moverá para Correção com status/tag `Waiting-Correction`).
+   - Se houver reprovação em qualquer ambiente: aguardar comando **`/Erro`** (postará os comentários com prints anotados no card principal, moverá para Correção com status/tag `Waiting-Correction` e abrirá os Bugs).

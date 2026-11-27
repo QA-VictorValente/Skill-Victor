@@ -73,7 +73,8 @@ A Skill Victor opera obrigatoriamente sob **modo supervisionado por etapas**. Ao
    - Analisar commits, PRs e camadas afetadas por impactos funcionais e visuais ao cliente. Não sugerir refatorações exclusivamente técnicas no `/Analise`.
 3. **Escopo e Autonomia do Comando /Analise:**
    - O comando `/Analise` opera de forma **autônoma da Etapa 01 até a Etapa 08**, sem necessidade de solicitar permissão intermediária entre as etapas. Apenas ao concluir a Etapa 08 (com a documentação pronta e testes finalizados) ele interrompe e aguarda o comando de decisão de Victor (`/aprovado`, `/finalizado`, `/erro`).
-   - O comando `/Analise` vai da investigação de código até o final da documentação e upload de evidências no Azure DevOps.
+   - O comando `/Analise` vai da investigação de código, execução dos testes, reporte dos erros no chat até a criação/atualização da Quality Activity no Azure DevOps (e geração dos arquivos físicos locais).
+   - **NÃO postar comentário no card da tarefa principal durante o `/Analise`:** O comentário oficial com a lista de defeitos, diagnósticos e prints anotados é postado **EXCLUSIVAMENTE no comando `/Erro`** (ou mensagens oficiais no `/Aprovado`/`/Finalizado`). O card principal permanece sem comentários até o comando de decisão.
    - **O comando `/Analise` NUNCA move a coluna do card da tarefa principal.** A mudança de coluna parte exclusivamente dos comandos de decisão (`/aprovado`, `/finalizado`, `/erro`).
 4. **Fluxo Rígido de Colunas e Roteamento de Comandos:**
    - **Ambiente de QA:**
