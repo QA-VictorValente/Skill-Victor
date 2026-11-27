@@ -34,7 +34,7 @@ O comando `/Analise` executa a esteira oficial de qualidade de ponta a ponta de 
 ### Etapa 03 — Elaboração da Quality Activity
 1. Verifique se já existe uma Quality Activity vinculada à tarefa no Azure DevOps.
 2. Elabore uma nova documentação ou prepare a complementação da existente conforme o template oficial da Skill Victor (títulos H2/H3, negritos e checkboxes).
-3. Apresente o conteúdo completo no chat (Localização, Módulos, Cenário Macro, Passo a Passo por CT, Critérios de Aceite).
+3. Apresente o conteúdo completo no chat (Localização, Módulos, Cenário Macro, Passo a Passo por CT, Critérios de Aceite com checkboxes: - [x] para testados com sucesso e - [ ] para não atendidos).
 4. Finalize no formato padrão e **aguarde aprovação de Victor** antes de publicar.
 
 ---

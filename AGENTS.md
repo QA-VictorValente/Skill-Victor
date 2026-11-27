@@ -89,6 +89,7 @@ A Skill Victor opera obrigatoriamente sob **modo supervisionado por etapas**. Ao
 5. **Documentação Padronizada e Artefatos:**
    - Gerar sempre `QUALITY_ACTIVITY_<Ticket>.txt` e `TC_<Modulo>_<Ticket>_<Data>.csv` na raiz e apresentar no chat.
    - Quality Activity: título obrigatoriamente no formato [ID da tarefa principal] - [Título da tarefa principal], sempre atribuída a **Victor Valente** (VICTOR SOUZA) e vinculada como Child à tarefa original.
+   - Critérios de Aceite na Quality Activity: devem ser estruturados como checkboxes markdown (- [x] marcando os critérios testados com sucesso e - [ ] desmarcados os critérios não atendidos/reprovados).
    - Bug: sempre atribuído ao **desenvolvedor responsável pela tarefa original** e vinculado à tarefa. O QA não fecha Bugs.
    - Preservar rigorosamente o responsável original da tarefa em qualquer movimentação.
 6. **Roteamento de Ambiente por Tipo de Demanda:**
