@@ -112,4 +112,11 @@ A Skill Victor opera obrigatoriamente sob **modo supervisionado por etapas**. Ao
      - Mensagem:
        `[ID da task] - [Título do Ticket]`
        `@[Desenvolvedor responsável]`
+9. **Identidade Git e Autoria de Commits:**
+   - **Para repositórios no GitHub (`github.com`):** Commits devem ser OBRIGATORIAMENTE assinados como:
+     - `user.name`: `Victor Valente`
+     - `user.email`: `victorvalente456@gmail.com`
+     (Isso garante compatibilidade imediata com pipelines da Vercel, permissões de deploy Hobby e contribuições no GitHub).
+   - **Para repositórios no Azure DevOps IzzyWay:** Preservar `VICTOR SOUZA` (`Victor.souza@izzyway.com.br`).
+
 
